@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dunia Catering – Katering Premium untuk Setiap Momen</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7fbf9;--s:#eaf4fb;--s2:#ffffff;--gold:#1f8a5b;--gl:#0f5c3f;--blue:#1c6fb8;--t:#12302a;--m:#5d7a73;--b:#d9e9e2}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--t);line-height:1.7;font-weight:300}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:#ffffffee;backdrop-filter:blur(10px);border-bottom:1px solid var(--b)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:'Playfair Display',serif;font-size:22px;color:var(--gl);letter-spacing:1px}
+.logo span{color:var(--t)}
+nav a{color:var(--t);text-decoration:none;margin-left:22px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:400}
+nav a:hover{color:var(--gold)}
+.hero{padding:110px 0 90px;text-align:center;background:linear-gradient(135deg,#0b4a37 0,#126b5a 50%,#1c6fb8 100%);color:#fff}
+.tag{color:var(--gold);letter-spacing:5px;font-size:12px;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.2;margin:16px 0}
+.hero h1 em{color:var(--gl);font-style:italic}
+.hero p{max-width:540px;margin:0 auto 32px;color:var(--m)}
+.line{width:60px;height:1px;background:linear-gradient(90deg,var(--gold),var(--blue));margin:18px auto}
+.btn{display:inline-block;border:1px solid var(--gold);cursor:pointer;background:transparent;color:var(--gl);font:500 13px Poppins;letter-spacing:2px;text-transform:uppercase;padding:13px 32px;text-decoration:none;transition:.25s}
+.btn:hover,.btn.p{background:var(--gold);color:#fff}
+.btn.p:hover{background:var(--blue);border-color:var(--blue)}
+.btn.g{background:#25d366;border-color:#25d366;color:#fff}
+section{padding:70px 0}
+.alt{background:var(--s)}
+h2{font-size:clamp(26px,4vw,38px);text-align:center;color:var(--gl)}
+.sub{text-align:center;color:var(--m);margin-bottom:32px;font-size:14px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
+.feat div{padding:26px 18px;border:1px solid var(--b);background:var(--s2)}
+.feat i{font-style:normal;font-size:32px}.feat h3{font-size:18px;color:var(--gl);margin:8px 0 4px}.feat p{font-size:13px;color:var(--m)}
+.tabs{display:flex;gap:8px;overflow-x:auto;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{background:transparent;border:1px solid var(--b);color:var(--m);padding:8px 18px;font:400 13px Poppins;cursor:pointer;letter-spacing:.5px}
+.tabs button.on{background:var(--gold);color:#fff;border-color:var(--gold);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--s2);border:1px solid var(--b);padding:22px 18px;text-align:center;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 10px 24px #1f8a5b1f}
+.card .e{font-size:50px}.card h3{font-size:18px;margin:6px 0 2px}.card small{color:var(--m);font-size:12px;display:block;min-height:36px}
+.price{color:var(--blue);font-weight:500;margin:8px 0 12px}
+.qty{display:flex;justify-content:center;align-items:center;gap:14px}
+.qty button{width:34px;height:34px;border:1px solid var(--gold);background:transparent;color:var(--gl);font-size:18px;cursor:pointer}
+.qty button:hover{background:var(--gold);color:#fff}
+.box{background:var(--s2);border:1px solid var(--b);padding:26px;margin-top:24px}
+label{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--m);margin:14px 0 5px}
+input,textarea,select{width:100%;padding:11px 13px;border:1px solid var(--b);background:#f7fbf9;color:var(--t);font:14px Poppins}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--gold)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sum{display:flex;justify-content:space-between;font-size:20px;color:var(--gl);margin:16px 0;padding-top:14px;border-top:1px dashed var(--b)}
+.msg{margin-top:12px;font-size:14px;text-align:center;color:var(--gl)}
+footer{background:#0b4a37;text-align:center;padding:32px 18px;font-size:13px;color:#cfe9df}
+.fab{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:28px;text-decoration:none;box-shadow:0 6px 18px #0008;z-index:30}
+.cartbar{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:var(--blue);color:#fff;box-shadow:0 6px 18px #0003;padding:10px 24px;font-weight:500;font-size:14px;text-decoration:none;z-index:30;display:none;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.stat{background:var(--s2);border:1px solid var(--b);padding:18px}
+.stat b{display:block;font:500 24px 'Playfair Display';color:var(--gl)}.stat span{font-size:12px;color:var(--m)}
+.in b{color:#1f8a5b}.out b{color:#e03131}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{padding:9px;border-bottom:1px solid var(--b);text-align:left}th{color:var(--gold);font-weight:500}
+td a{color:var(--gl)}
+.scroll{overflow-x:auto}.hide{display:none}
+@media(max-width:600px){.row{grid-template-columns:1fr}nav a{margin-left:12px;font-size:11px;letter-spacing:.5px}.logo{font-size:17px}}
+.hero .tag,.hero h1 em{color:#9be7c4}.hero p{color:#d5ede4}.hero .btn{border-color:#fff;color:#fff}.hero .btn:hover{background:#fff;color:#0f5c3f}.hero .btn.p{background:#fff;color:#0f5c3f}.hero .btn.p:hover{background:#9be7c4;border-color:#9be7c4}.hero .line{background:#9be7c4}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><div class="logo">Dunia <span>Catering</span></div>
+<div><a href="#menu">Menu</a><a href="#pesan">Pesan</a><a id="wa-nav" target="_blank">Kontak</a><a href="#admin">Admin</a></div></div></nav>
+
+<div id="publik">
+<header class="hero"><div class="wrap">
+<div class="tag">Premium Catering Service</div>
+<h1>Cita Rasa <em>Istimewa</em><br>untuk Setiap Momen</h1><div class="line"></div>
+<p>Dari nasi box harian hingga pesta pernikahan, kami hadirkan hidangan segar, higienis, dan diantar tepat waktu.</p>
+<a class="btn p" href="#menu">Lihat Menu</a> &nbsp; <a class="btn" href="#pesan">Pesan Sekarang</a></div></header>
+
+<section class="alt"><div class="wrap"><div class="feat">
+<div><i>👨‍🍳</i><h3>Dimasak Segar</h3><p>Bahan pilihan, dimasak di hari pengiriman.</p></div>
+<div><i>🚚</i><h3>Tepat Waktu</h3><p>Antar sesuai jadwal acara Anda.</p></div>
+<div><i>✨</i><h3>Higienis</h3><p>Dapur bersih dengan kemasan rapi.</p></div>
+<div><i>💰</i><h3>Harga Bersahabat</h3><p>Paket fleksibel untuk semua budget.</p></div></div></div></section>
+
+<section id="menu"><div class="wrap">
+<h2>Menu Kami</h2><div class="line"></div><p class="sub">Pilih kategori, tentukan jumlah, lalu lanjut ke pemesanan</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="menuGrid"></div></div></section>
+
+<section id="pesan" class="alt"><div class="wrap" style="max-width:660px">
+<h2>Form Pemesanan</h2><div class="line"></div><p class="sub">Pesanan tersimpan otomatis dan dikonfirmasi lewat WhatsApp</p>
+<div class="box">
+<div id="ringkas" style="font-size:14px;color:var(--m)">Belum ada menu dipilih.</div>
+<div class="sum"><span>Total</span><span id="total">Rp 0</span></div>
+<label>Nama</label><input id="nama" placeholder="Nama lengkap">
+<div class="row"><div><label>No. WhatsApp</label><input id="hp" placeholder="08xxxxxxxxxx" inputmode="tel"></div>
+<div><label>Tanggal Acara</label><input id="tgl" type="date"></div></div>
+<label>Alamat Pengiriman</label><textarea id="alamat" rows="2"></textarea>
+<label>Catatan (opsional)</label><textarea id="cat" rows="2"></textarea>
+<button class="btn p" style="width:100%;margin-top:20px" id="kirim">Kirim Pesanan</button>
+<div class="msg" id="msg"></div></div></div></section>
+
+<section><div class="wrap" style="text-align:center"><h2>Hubungi Kami</h2><div class="line"></div>
+<p class="sub">Butuh paket khusus atau konsultasi menu? Chat langsung dengan kami.</p>
+<a class="btn g" id="wa-btn" target="_blank">💬 Chat via WhatsApp</a></div></section>
+<a class="cartbar" id="cartbar" href="#pesan"></a>
+</div>
+
+<div id="admin" class="hide"><section><div class="wrap">
+<h2>Menu Admin</h2><div class="line"></div><p class="sub">Khusus pemilik Dunia Catering</p>
+<div id="login" class="box" style="max-width:380px;margin:auto">
+<label>Password Admin</label><input id="pw" type="password">
+<button class="btn p" style="width:100%;margin-top:16px" id="masuk">Masuk</button><div class="msg" id="lmsg"></div></div>
+<div id="dash" class="hide">
+<div class="stats">
+<div class="stat"><b id="sPesan">0</b><span>Jumlah Pemesan</span></div>
+<div class="stat"><b id="sPorsi">0</b><span>Total Item Dipesan</span></div>
+<div class="stat in"><b id="sIn">Rp 0</b><span>Pemasukan</span></div>
+<div class="stat out"><b id="sOut">Rp 0</b><span>Pengeluaran</span></div>
+<div class="stat"><b id="sLaba">Rp 0</b><span>Laba Bersih</span></div></div>
+<div class="box"><h3>Catat Pemasukan / Pengeluaran</h3>
+<div class="row"><div><label>Jenis</label><select id="jenis"><option>Pemasukan</option><option>Pengeluaran</option></select></div>
+<div><label>Jumlah (Rp)</label><input id="jml" type="number" min="0"></div></div>
+<label>Keterangan</label><input id="ket" placeholder="mis. Pembayaran Bu Sari / Beli beras 25kg">
+<button class="btn p" style="margin-top:16px" id="simpan">Simpan</button><div class="msg" id="tmsg"></div></div>
+<div class="box"><h3>Kelola Menu</h3><p style="font-size:13px;color:var(--m)">Perubahan yang disimpan langsung terlihat oleh semua pengunjung di semua device.</p>
+<div class="scroll"><table id="tMenu" style="min-width:820px"></table></div>
+<button class="btn" style="margin-top:14px" id="tambahMenu">+ Tambah Menu</button> <button class="btn p" style="margin-top:14px" id="simpanMenu">Simpan Menu</button><div class="msg" id="mmsg"></div></div>
+<div class="box"><h3>Daftar Pemesan</h3><div class="scroll"><table id="tPesan"></table></div></div>
+<div class="box"><h3>Riwayat Keuangan</h3><div class="scroll"><table id="tTx"></table></div></div>
+<button class="btn" style="margin-top:18px" id="keluar">Keluar</button>
+</div></div></section></div>
+
+<footer>© Dunia Catering · Cita rasa istimewa untuk momen Anda</footer>
+<a class="fab" id="wa-fab" target="_blank">💬</a>
+
+<script>
+/* ====== PENGATURAN – UBAH DI SINI ====== */
+const CONFIG={
+  WA:"6281234567890", // format 62, tanpa + atau 0
+  API:"PASTE_URL_APPS_SCRIPT_DI_SINI",
+  MENU:{
+   "Nasi Box":[
+    ["🍱","Nasi Box Ekonomis","Nasi, ayam goreng, sayur, kerupuk",20000],
+    ["🍛","Nasi Box Reguler","Nasi, ayam, telur, tumisan, sambal",28000],
+    ["🍗","Nasi Box Spesial","Ayam bakar, 3 lauk, buah",35000],
+    ["🥘","Nasi Box Premium","Rendang/steak ayam, 4 lauk, buah, puding",50000],
+    ["💛","Nasi Kuning Box","Nasi kuning, ayam suwir, telur, orek",30000],
+    ["🍚","Nasi Liwet Box","Liwet, ayam, tahu tempe, lalapan",32000]],
+   "Tumpeng":[
+    ["🎂","Tumpeng Mini","Untuk 5 orang, lauk lengkap",250000],
+    ["🎊","Tumpeng Reguler","Untuk 10 orang, lauk lengkap",450000],
+    ["🏆","Tumpeng Besar","Untuk 20 orang, lauk lengkap",850000],
+    ["🌼","Tumpeng Kuning Syukuran","Untuk 10 orang, hiasan sayur",500000]],
+   "Prasmanan":[
+    ["🍽️","Prasmanan Paket A","Per orang, 5 menu (min. 50 pax)",45000],
+    ["🍴","Prasmanan Paket B","Per orang, 7 menu + dessert",60000],
+    ["⭐","Prasmanan Premium","Per orang, 9 menu + live pasta",85000],
+    ["💍","Paket Pernikahan","Per orang, full menu & dekorasi",120000]],
+   "Snack Box":[
+    ["📦","Snack Box A","2 kue + air mineral",15000],
+    ["🎁","Snack Box B","3 kue + buah + minuman",22000],
+    ["👑","Snack Box Premium","4 kue + dessert + minuman",30000],
+    ["🍰","Brownies Box","Brownies panggang, 12 potong",45000]],
+   "Kue & Dessert":[
+    ["🥟","Risoles Mayo","Per pcs",5000],
+    ["🌿","Lemper Ayam","Per pcs",4000],
+    ["🍮","Puding Coklat Cup","Per cup",8000],
+    ["🍓","Salad Buah Cup","Per cup",12000]],
+   "Minuman":[
+    ["🍵","Es Teh Manis","Per gelas",5000],
+    ["🍊","Es Jeruk","Per gelas",7000],
+    ["🍹","Es Buah Segar","Per gelas",12000],
+    ["💧","Air Mineral","Per botol",4000]],
+   "Lauk Tambahan":[
+    ["🍗","Ayam Goreng/Bakar","Per potong",12000],
+    ["🥩","Rendang Sapi","Per porsi",18000],
+    ["🥚","Telur Balado","Per porsi",8000],
+    ["🥔","Sambal Goreng Kentang","Per porsi",7000]]
+  }
+};
+/* ======================================= */
+const $=id=>document.getElementById(id), rp=n=>"Rp "+Number(n||0).toLocaleString("id-ID");
+const waLink=t=>`https://wa.me/${CONFIG.WA}?text=${encodeURIComponent(t||"Halo Dunia Catering, saya ingin bertanya.")}`;
+["wa-nav","wa-btn","wa-fab"].forEach(i=>$(i).href=waLink());
+let ALL=[],cart={},kat="",DEF=[];
+for(const k in CONFIG.MENU)CONFIG.MENU[k].forEach(m=>DEF.push({kat:k,e:m[0],n:m[1],d:m[2],h:m[3],on:true}));
+const toObj=m=>({kat:m[0],e:m[1],n:m[2],d:m[3],h:Number(m[4]),on:m[5]!="Tidak"});
+function setMenu(L){ALL=L.filter(m=>m.on).map((m,i)=>({...m,id:i+1}));cart={};const ks=[...new Set(ALL.map(m=>m.kat))];if(!ks.includes(kat))kat=ks[0]||"";tampil();hitung()}
+function tampil(){const ks=[...new Set(ALL.map(m=>m.kat))];
+  $("tabs").innerHTML=ks.map(k=>`<button class="${k==kat?"on":""}" onclick="kat='${k}';tampil()">${k}</button>`).join("");
+  $("menuGrid").innerHTML=ALL.filter(m=>m.kat==kat).map(m=>`<div class="card"><div class="e">${m.e}</div><h3>${m.n}</h3><small>${m.d}</small>
+  <div class="price">${rp(m.h)}</div><div class="qty"><button onclick="ubah(${m.id},-1)">−</button><b id="q${m.id}">${cart[m.id]||0}</b><button onclick="ubah(${m.id},1)">+</button></div></div>`).join("")}
+function ubah(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);$("q"+id).textContent=cart[id];hitung()}
+const items=()=>ALL.filter(m=>cart[m.id]>0).map(m=>({...m,q:cart[m.id]}));
+function hitung(){const it=items(),tot=it.reduce((s,i)=>s+i.q*i.h,0),jml=it.reduce((s,i)=>s+i.q,0);
+  $("ringkas").innerHTML=it.length?it.map(i=>`${i.e} ${i.n} × ${i.q} = ${rp(i.q*i.h)}`).join("<br>"):"Belum ada menu dipilih.";
+  $("total").textContent=rp(tot);
+  $("cartbar").style.display=jml?"block":"none";$("cartbar").textContent=`🛒 ${jml} item · ${rp(tot)} — Lanjut Pesan`}
+setMenu(DEF);
+fetch(CONFIG.API,{cache:"no-store"}).then(r=>r.json()).then(r=>{if(r.ok&&r.menu.length)setMenu(r.menu.map(toObj))}).catch(()=>{});
+$("kirim").onclick=async()=>{
+  const it=items(),nama=$("nama").value.trim(),hp=$("hp").value.trim(),alamat=$("alamat").value.trim();
+  if(!it.length||!nama||!hp||!alamat)return $("msg").textContent="Lengkapi menu, nama, WhatsApp, dan alamat.";
+  const total=it.reduce((s,i)=>s+i.q*i.h,0),porsi=it.reduce((s,i)=>s+i.q,0);
+  const d={action:"order",nama,hp,alamat,tanggal:$("tgl").value,catatan:$("cat").value,items:it.map(i=>`${i.n} x${i.q}`).join(", "),porsi,total};
+  $("kirim").disabled=true;$("msg").textContent="Mengirim...";
+  try{await fetch(CONFIG.API,{method:"POST",body:JSON.stringify(d)});}catch(e){}
+  $("kirim").disabled=false;$("msg").textContent="Pesanan terkirim! Mengarahkan ke WhatsApp...";
+  window.open(waLink(`Halo Dunia Catering, saya mau pesan:\n${it.map(i=>`• ${i.n} x${i.q}`).join("\n")}\nTotal: ${rp(total)}\nTanggal: ${d.tanggal||"-"}\nNama: ${nama}\nAlamat: ${alamat}\nCatatan: ${d.catatan||"-"}`),"_blank");
+};
+/* ===== ADMIN ===== */
+let PW="";
+const call=d=>fetch(CONFIG.API,{method:"POST",body:JSON.stringify({...d,pw:PW})}).then(r=>r.json());
+function route(){const a=location.hash==="#admin";$("admin").classList.toggle("hide",!a);$("publik").classList.toggle("hide",a);$("wa-fab").classList.toggle("hide",a)}
+addEventListener("hashchange",route);route();
+async function muat(){
+  const r=await call({action:"data"});
+  if(!r.ok){$("lmsg").textContent=r.error||"Gagal masuk";return false}
+  const P=r.pesanan,T=r.transaksi,sum=j=>T.filter(t=>t[1]==j).reduce((s,t)=>s+Number(t[3]),0);
+  const inn=sum("Pemasukan"),out=sum("Pengeluaran"),f=v=>new Date(v).toLocaleDateString("id-ID");
+  $("sPesan").textContent=P.length;$("sPorsi").textContent=P.reduce((s,p)=>s+Number(p[6]),0);
+  $("sIn").textContent=rp(inn);$("sOut").textContent=rp(out);$("sLaba").textContent=rp(inn-out);
+  $("tPesan").innerHTML="<tr><th>Tgl</th><th>Nama</th><th>HP</th><th>Pesanan</th><th>Total</th><th>Acara</th></tr>"+
+   P.slice().reverse().map(p=>`<tr><td>${f(p[0])}</td><td>${p[1]}</td><td><a href="https://wa.me/${String(p[2]).replace(/^0/,"62")}" target="_blank">${p[2]}</a></td><td>${p[5]}</td><td>${rp(p[7])}</td><td>${p[4]?f(p[4]):"-"}</td></tr>`).join("");
+  $("tTx").innerHTML="<tr><th>Tgl</th><th>Jenis</th><th>Keterangan</th><th>Jumlah</th></tr>"+
+   T.slice().reverse().map(t=>`<tr><td>${f(t[0])}</td><td>${t[1]}</td><td>${t[2]}</td><td>${rp(t[3])}</td></tr>`).join("");
+  EDIT=r.menu.length?r.menu.map(toObj):DEF.map(m=>({...m}));renderMenu();
+  return true}
+let EDIT=[];const q=v=>String(v).replace(/"/g,"&quot;");
+function renderMenu(){$("tMenu").innerHTML="<tr><th>Kategori</th><th>Emoji</th><th>Nama</th><th>Deskripsi</th><th>Harga</th><th>Tampil</th><th></th></tr>"+
+ EDIT.map((m,i)=>`<tr><td><input value="${q(m.kat)}" onchange="EDIT[${i}].kat=this.value"></td><td style="width:70px"><input value="${q(m.e)}" onchange="EDIT[${i}].e=this.value"></td><td><input value="${q(m.n)}" onchange="EDIT[${i}].n=this.value"></td><td><input value="${q(m.d)}" onchange="EDIT[${i}].d=this.value"></td><td style="width:110px"><input type="number" value="${m.h}" onchange="EDIT[${i}].h=this.value"></td><td><input type="checkbox" style="width:auto" ${m.on?"checked":""} onchange="EDIT[${i}].on=this.checked"></td><td><button class="btn" style="padding:6px 12px" onclick="EDIT.splice(${i},1);renderMenu()">Hapus</button></td></tr>`).join("")}
+$("tambahMenu").onclick=()=>{EDIT.push({kat:EDIT.length?EDIT[EDIT.length-1].kat:"Nasi Box",e:"🍽️",n:"",d:"",h:0,on:true});renderMenu()};
+$("simpanMenu").onclick=async()=>{$("mmsg").textContent="Menyimpan...";const L=EDIT.filter(m=>m.n.trim());
+  const r=await call({action:"menuSet",menu:L});$("mmsg").textContent=r.ok?"Menu tersimpan ✔ Sudah tampil untuk semua pengunjung.":(r.error||"Gagal");if(r.ok){EDIT=L;renderMenu()}};
+$("masuk").onclick=async()=>{PW=$("pw").value;$("lmsg").textContent="Memeriksa...";
+  try{if(await muat()){$("login").classList.add("hide");$("dash").classList.remove("hide")}}catch(e){$("lmsg").textContent="Gagal terhubung ke Google Sheets."}};
+$("simpan").onclick=async()=>{
+  if(!$("jml").value||!$("ket").value)return $("tmsg").textContent="Isi jumlah dan keterangan.";
+  const r=await call({action:"tx",jenis:$("jenis").value,jumlah:$("jml").value,ket:$("ket").value});
+  $("tmsg").textContent=r.ok?"Tersimpan ✔":(r.error||"Gagal");
+  if(r.ok){$("jml").value=$("ket").value="";muat()}};
+$("keluar").onclick=()=>{PW="";$("dash").classList.add("hide");$("login").classList.remove("hide");$("pw").value="";location.hash=""};
+</script>
+</body>
+</html>
